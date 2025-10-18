@@ -1,0 +1,11 @@
+<div class="cart-panel">
+  <h4>🛒 Lista de Productos Agregados</h4>
+  <ul *ngIf="productos.length > 0; else emptyCart">
+    <li *ngFor="let producto of productos">
+      {{ producto }}
+    </li>
+  </ul>
+  <ng-template #emptyCart>
+    <p>El carrito está vacío.</p>
+  </ng-template>
+</div>

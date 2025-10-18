@@ -1,0 +1,13 @@
+<div class="container">
+  <h1>Super Mercado Lite</h1>
+
+  <app-agregar (productoAgregado)="agregarProductoAlCarrito($event)"></app-agregar>
+
+  <p *ngIf="mensaje()" class="succes-msg">{{ mensaje() }}</p>
+  <!-- 3. Botón para mostrar/ocultar el carrito -->
+   <button class="fab-cart" (click) = "toggleCarrito()">🛒 ({{ productos().length }}) </button>
+
+   <div *ngIf="mostrarCarrito()">
+     <app-cart [productos]="productos()"></app-cart>
+   </div>
+</div>

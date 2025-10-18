@@ -1,0 +1,14 @@
+<div class="agregar-form">
+  <h3>Agregar producto</h3>
+
+  <input 
+    type="text" 
+    placeholder="Nombre del producto..."
+    [(ngModel)]="nombreProducto" 
+    [ngModelOptions]="{standalone:true}"
+  >
+
+  <button (click)="agregarProducto()" [disabled]="!nombreProducto()">
+    Agregar
+  </button>
+</div>
